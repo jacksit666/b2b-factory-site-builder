@@ -1,0 +1,4 @@
+产品编号(必填),所属大类(英文或中文),子系列(没有可留空),产品名称,常规尺寸(注明单位如cm),支持定制尺寸(是/否),支持定制颜色材质(是/否),核心卖点(2-3条用分号隔开),参考价(默认填Inquire),对应图片所在子文件夹或关键词备注
+SKU-01,Category A,,Model Alpha,200 x 90 x 90 cm,是,是,高质量耐磨材质; 资深工匠手工打造; 静音阻尼五金,Inquire,放在02_产品图片/Model_Alpha文件夹
+SKU-02,Category A,,Model Beta,150 x 80 x 90 cm,是,是,紧凑尺寸适合中小型空间; 支持内部格局定制,Inquire,放在02_产品图片/Model_Beta文件夹
+SKU-03,Category B,Series One,Door Style 01,按需定制,是,是,防刮易打理; 多种封边与五金可选,Inquire,放在02_产品图片/Door_01文件夹
